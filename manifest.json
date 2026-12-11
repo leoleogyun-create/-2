@@ -1,0 +1,16 @@
+{
+  "name": "브루마블 클래식",
+  "short_name": "브루마블",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e4",
+  "theme_color": "#173f35",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
